@@ -1,0 +1,1 @@
+# refleksia-tab8s-satysy
